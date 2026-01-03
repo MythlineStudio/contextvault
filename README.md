@@ -1,4 +1,4 @@
-# ContextVault
+# ContextVault v0.1
 
 ContextVault is a local-first, SQLite-backed record store for structured and semi-structured text data, designed to serve as a dependable storage spine inside larger systems.
 
